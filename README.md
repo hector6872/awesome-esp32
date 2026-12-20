@@ -570,6 +570,7 @@ Protect secrets with offline dedicated hardware.
   <a href="https://github.com/PierreGode/WaveshareESP32C6LCD"><img src="media/WaveshareESP32C6LCD.jpg" height="120" alt="WaveshareESP32C6LCD" title="WaveshareESP32C6LCD - Wi-Fi 6 & BLE Proximity & Security Auditor"></a>
 </p>
 
+- [BlueKey](https://github.com/zhiyi7/bluekey) - ESP32-S3 firmware that turns a development board into a USB FIDO2 security key, with Bluetooth passkeys on Windows.
 - **Wi-Fi CSI Handheld Human Radar**: Handheld presence and motion detector for M5Stack Cardputer ADV using Wi-Fi Channel State Information (CSI) to detect human movement through walls with a dual-screen PPI radar scope and live metrics. [Cardputer-CSI-Human-Detector](https://github.com/skizzophrenic/Cardputer-CSI-Human-Detector)
   <details>
     <summary>🖼️ Preview</summary>
