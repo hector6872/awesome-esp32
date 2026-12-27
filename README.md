@@ -123,6 +123,7 @@ Create pocket companions, physical party games, and physics-driven desk toys.
     <br>
     <a href="https://github.com/V4C38/esp32-fluidbox"><img src="media/esp32-fluidbox.jpg" width="400" alt="esp32-fluidbox preview" title="esp32-fluidbox - Interactive 2D Fluid & Particle Physics Box"></a>
   </details>
+- [itwalks](https://github.com/abdumutalipabay0/itwalks/tree/main/firmware) - Firmware for walking robots with hobby servos on ESP32, ESP32-S2, ESP32-S3 and ESP32-C3: flashed from the browser, it sorts out the servo wires by asking "What moved?" on your phone, and you drive it from there.
 - **Schedule-Aware Desk Pet Cat**: Animated pixel-art cat for ESP32-S3 AMOLED boards that learns your daily routines and schedules to seek attention when you are around. [pixelcat](https://github.com/toddsherman/pixelcat)
   <details>
     <summary>🖼️ Preview</summary>
